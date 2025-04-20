@@ -1,0 +1,1 @@
+Pojeto de Bolsa para o IFRS. Construir um ecossitema baseado em OpenID Connect, usando ferramentas modernas de DevOps, automação e segurança. O desafio avalia sua capacidade de trabalhar com infraestrutura automatizada, protocolos de identidade e testes reprodutíveis — elementos centrais no GT-BAITA.
